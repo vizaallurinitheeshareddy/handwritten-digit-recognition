@@ -1,0 +1,11 @@
+{
+  "Original": 98.7,
+  "Rotate -20\u00b0": 98.67,
+  "Rotate -10\u00b0": 98.87,
+  "Rotate 10\u00b0": 98.67,
+  "Rotate 20\u00b0": 98.37,
+  "Shift 3px right": 98.5,
+  "Shift 3px down": 97.9,
+  "Gaussian noise \u03c3=0.2": 53.2,
+  "Gaussian noise \u03c3=0.4": 20.53
+}

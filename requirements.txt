@@ -1,0 +1,13 @@
+streamlit==1.35.0
+streamlit-drawable-canvas==0.9.3
+tensorflow-cpu==2.16.1
+numpy==1.26.4
+Pillow==10.3.0
+opencv-python-headless==4.9.0.80
+scikit-learn==1.4.2
+scipy==1.13.0
+pandas==2.2.2
+matplotlib==3.8.4
+keras==3.3.3
+pyarrow==15.0.2
+pyarrow==15.0.2

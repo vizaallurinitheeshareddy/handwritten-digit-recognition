@@ -1,0 +1,22 @@
+[
+  {
+    "Model": "Logistic Regression",
+    "Test accuracy (%)": 92.67,
+    "Train time (s)": 44.9
+  },
+  {
+    "Model": "Random Forest",
+    "Test accuracy (%)": 97.04,
+    "Train time (s)": 11.0
+  },
+  {
+    "Model": "SVM (RBF kernel)",
+    "Test accuracy (%)": 97.69,
+    "Train time (s)": 87.0
+  },
+  {
+    "Model": "CNN (ours)",
+    "Test accuracy (%)": 99.21,
+    "Train time (s)": null
+  }
+]
